@@ -1,0 +1,19 @@
+objective:
+  max_words: 40
+  tone: professional
+  output_style: paragraph
+
+project:
+  max_words: 80
+  tone: technical
+  output_style: bullet_points
+
+skills:
+  max_words: 30
+  tone: concise
+  output_style: comma_list
+
+experience:
+  max_words: 120
+  tone: professional
+  output_style: bullet_points
